@@ -1,0 +1,7 @@
+pyttsx3
+SpeechRecognition[audio]
+google-genai
+python-dotenv
+deep-translator
+mysql-connector-python
+streamlit
